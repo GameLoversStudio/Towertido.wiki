@@ -1,1 +1,1 @@
-[v1.0](https://github.com/GameLoversStudio/Towertido/wiki/GDD/GDD-v1.0)
+[v1.0](https://github.com/GameLoversStudio/Towertido/wiki/GDD-v1.0)
