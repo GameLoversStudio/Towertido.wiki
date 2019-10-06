@@ -140,6 +140,7 @@ Ver [Tabla de características](#tabla_enem).
 
 Los [huecos constructores](#build_void) totales son el doble del número de pisos que tenga la torre, teniendo el mismo número de huecos a ambos lados de la torre.
 
+La vida de la [Torre de defensa](#tor_def) irá aumentando en función de los niveles que pasen: <font color = grey>Vida = 300 + 100*Número actual de nivel</font>
 
 |Nivel|Nº Pisos| Número Oleadas|Tipo Torreta|Tipo Enemigo|
 |-:|-:|-:|-:|-:|
