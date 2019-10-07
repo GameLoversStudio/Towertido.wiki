@@ -31,15 +31,10 @@ Muestra una lista de los créditos
 
 Además de los botones hay un fondo (gráfico y musical) coherente a la temática del juego.
 
-### 1.2. Menú de pausa
-Al pulsarse el botón de pausa mientras se está jugando, el juego se congela y aparecen los siguientes botones:
-- **Reanudar**: volver al juego.
-- **Reiniciar**: se reinicia el nivel desde el principio.
-- **Menú principal**: se vuelve al menú pricipal, perdiéndose todo el progreso del nivel jugado.
-### 1.3. Menú de selección de nivel
+### 1.2. Menú de selección de nivel
 Muestra una lista con los niveles disponibles y los niveles totales del juego.
 
-### 1.4. Interfaz durante el *gameplay*
+### 1.3. Interfaz durante el *gameplay*
 
 El HUD en pantalla estará compuesto por los siguientes elementos:
 
@@ -51,6 +46,12 @@ El HUD en pantalla estará compuesto por los siguientes elementos:
 6. *Hueco constructor*: Indica la posiciones en las que se puede construir. Será visible cuando se pueda construir. 
 7. *Lista constructora*: Indica el tipo de torretas que se pueden construir. Será visible cuando el jugador quiera mirar esa información.
 8. *Modo*: Indica si el jugador está en *modo disparo* o *modo edición*.
+
+### 1.4. Menú de pausa
+Al pulsarse la tecla de pausa mientras se está jugando, el juego se congela y aparecen los siguientes botones:
+- **Reanudar**: volver al juego.
+- **Reiniciar**: se reinicia el nivel desde el principio.
+- **Menú principal**: se vuelve al menú pricipal, perdiéndose todo el progreso del nivel jugado.
 
 ## 2. Jugabilidad
 ### 2.1. Mecánicas
