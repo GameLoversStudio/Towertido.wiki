@@ -47,6 +47,8 @@ El HUD en pantalla estará compuesto por los siguientes elementos:
 7. *Lista constructora*: Indica el tipo de torretas que se pueden construir. Será visible cuando el jugador quiera mirar esa información.
 8. *Modo*: Indica si el jugador está en *modo disparo* o *modo edición*.
 
+![HUD](https://i.imgur.com/tvf0qrx.jpg)
+
 ### 1.4. Menú de pausa
 Al pulsarse la tecla de pausa mientras se está jugando, el juego se congela y aparecen los siguientes botones:
 - **Reanudar**: volver al juego.
