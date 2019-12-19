@@ -215,3 +215,16 @@ La [Nave Madre](#m_ship) no inflige daño, sino que transporta 3 unidades de [Na
 *Plants vs Zombies*
 *Stark Tower Defense TD*
 *Pokemon Tower Defens*
+
+## 5.Bibliografía
+Los diversos recursos de licencia gratuita (imágenes, efectos de sonido, música, etc) se han conseguido gracias a las siguientes fuentes:
+
+www.youtube.com
+
+https://www.freepng.es/
+
+https://www.freepik.es/
+
+https://itch.io/game-assets/free
+
+https://opengameart.org/forums/2d-art
